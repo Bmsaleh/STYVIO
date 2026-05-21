@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STYVIO — Discover Fashion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ===================== ANNOUNCEMENT BAR ===================== -->
+  <div class="announcement-bar">
+    <p>Free shipping on orders over $100 &nbsp;·&nbsp; New arrivals every week &nbsp;·&nbsp; <a href="#">Shop Now</a></p>
+  </div>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <!-- Left nav -->
+      <nav class="nav-left">
+        <a href="#" class="nav-link">Women</a>
+        <a href="#" class="nav-link">Men</a>
+        <a href="#" class="nav-link">Designers</a>
+        <a href="#" class="nav-link">Sale</a>
+      </nav>
+
+      <!-- Logo -->
+      <a href="#" class="logo">STYVIO</a>
+
+      <!-- Right icons -->
+      <div class="nav-right">
+        <button class="icon-btn" aria-label="Search" id="searchToggle">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+          </svg>
+        </button>
+        <button class="icon-btn" aria-label="Account">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
+          </svg>
+        </button>
+        <button class="icon-btn cart-btn" aria-label="Shopping bag">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span class="cart-badge">3</span>
+        </button>
+        <button class="hamburger" aria-label="Menu" id="menuToggle">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Search overlay -->
+    <div class="search-overlay" id="searchOverlay">
+      <div class="search-overlay-inner">
+        <input type="text" placeholder="Search for designers, brands, products…" class="search-overlay-input" id="searchInput" />
+        <button class="search-close" id="searchClose">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <div class="search-suggestions">
+        <p class="suggestions-label">Popular searches</p>
+        <div class="suggestion-tags">
+          <a href="#" class="suggestion-tag">Trench coats</a>
+          <a href="#" class="suggestion-tag">Linen sets</a>
+          <a href="#" class="suggestion-tag">Leather bags</a>
+          <a href="#" class="suggestion-tag">Sneakers</a>
+          <a href="#" class="suggestion-tag">Midi dresses</a>
+          <a href="#" class="suggestion-tag">Blazers</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <nav class="mobile-nav">
+      <a href="#">Women</a>
+      <a href="#">Men</a>
+      <a href="#">Designers</a>
+      <a href="#">Sale</a>
+      <a href="#">Account</a>
+    </nav>
+  </div>
+
+  <main>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+      <div class="hero-bg">
+        <div class="hero-bg-img hero-bg-1"></div>
+        <div class="hero-bg-img hero-bg-2"></div>
+        <div class="hero-bg-img hero-bg-3"></div>
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="hero-eyebrow">Summer 2025</p>
+        <h1 class="hero-title">Your style,<br /><em>perfectly curated</em></h1>
+        <p class="hero-subtitle">Discover thousands of pieces from the world's leading designers and boutiques.</p>
+        <div class="hero-search">
+          <svg class="hero-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+          </svg>
+          <input type="text" placeholder="Search for a brand, item or trend…" class="hero-search-input" />
+          <button class="hero-search-btn">Search</button>
+        </div>
+        <div class="hero-tags">
+          <span class="hero-tag-label">Trending:</span>
+          <a href="#" class="hero-tag">Gucci</a>
+          <a href="#" class="hero-tag">Linen</a>
+          <a href="#" class="hero-tag">Balenciaga</a>
+          <a href="#" class="hero-tag">Blazer sets</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CATEGORIES ===================== -->
+    <section class="categories section">
+      <div class="container">
+        <div class="categories-grid">
+          <a href="#" class="category-card">
+            <div class="category-img cat-women"></div>
+            <div class="category-label">
+              <h3>Women</h3>
+              <span>Shop now →</span>
+            </div>
+          </a>
+          <a href="#" class="category-card">
+            <div class="category-img cat-men"></div>
+            <div class="category-label">
+              <h3>Men</h3>
+              <span>Shop now →</span>
+            </div>
+          </a>
+          <a href="#" class="category-card category-card--tall">
+            <div class="category-img cat-designers"></div>
+            <div class="category-label">
+              <h3>Designers</h3>
+              <span>Shop now →</span>
+            </div>
+          </a>
+          <a href="#" class="category-card">
+            <div class="category-img cat-bags"></div>
+            <div class="category-label">
+              <h3>Bags</h3>
+              <span>Shop now →</span>
+            </div>
+          </a>
+          <a href="#" class="category-card">
+            <div class="category-img cat-shoes"></div>
+            <div class="category-label">
+              <h3>Shoes</h3>
+              <span>Shop now →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TRENDING NOW ===================== -->
+    <section class="trending section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">What's hot</p>
+            <h2 class="section-title">Trending Now</h2>
+          </div>
+          <a href="#" class="section-link">View all →</a>
+        </div>
+        <div class="products-grid">
+
+          <article class="product-card">
+            <div class="product-img-wrap">
+              <div class="product-img prod-1"></div>
+              <button class="wishlist-btn" aria-label="Save to wishlist">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                </svg>
+              </button>
+              <span class="product-badge">New in</span>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Jacquemus</p>
+              <p class="product-name">Le Chiquito mini leather bag</p>
+              <div class="product-price-row">
+                <span class="product-price">$650</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-img-wrap">
+              <div class="product-img prod-2"></div>
+              <button class="wishlist-btn" aria-label="Save to wishlist">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                </svg>
+              </button>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Toteme</p>
+              <p class="product-name">Anagram embroidered coat</p>
+              <div class="product-price-row">
+                <span class="product-price">$1,290</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-img-wrap">
+              <div class="product-img prod-3"></div>
+              <button class="wishlist-btn" aria-label="Save to wishlist">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                </svg>
+              </button>
+              <span class="product-badge product-badge--sale">Sale</span>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Bottega Veneta</p>
+              <p class="product-name">Jodie intrecciato leather bag</p>
+              <div class="product-price-row">
+                <span class="product-price sale-price">$1,890</span>
+                <span class="product-original">$2,650</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-img-wrap">
+              <div class="product-img prod-4"></div>
+              <button class="wishlist-btn" aria-label="Save to wishlist">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                </svg>
+              </button>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">The Row</p>
+              <p class="product-name">Margaux 15 top handle bag</p>
+              <div class="product-price-row">
+                <span class="product-price">$4,200</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-img-wrap">
+              <div class="product-img prod-5"></div>
+              <button class="wishlist-btn" aria-label="Save to wishlist">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                </svg>
+              </button>
+              <span class="product-badge">New in</span>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Loewe</p>
+              <p class="product-name">Puzzle small leather bag</p>
+              <div class="product-price-row">
+                <span class="product-price">$2,450</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-img-wrap">
+              <div class="product-img prod-6"></div>
+              <button class="wishlist-btn" aria-label="Save to wishlist">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                </svg>
+              </button>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Prada</p>
+              <p class="product-name">Re-Edition 2005 nylon bag</p>
+              <div class="product-price-row">
+                <span class="product-price">$1,150</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== BRANDS ===================== -->
+    <section class="brands section section--gray">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">Style icons</p>
+            <h2 class="section-title">Top Designers</h2>
+          </div>
+          <a href="#" class="section-link">All designers →</a>
+        </div>
+        <div class="brands-track-wrap">
+          <div class="brands-track" id="brandsTrack">
+            <div class="brand-logo">Gucci</div>
+            <div class="brand-logo">Prada</div>
+            <div class="brand-logo">Loewe</div>
+            <div class="brand-logo">Bottega<br/>Veneta</div>
+            <div class="brand-logo">Jacquemus</div>
+            <div class="brand-logo">The Row</div>
+            <div class="brand-logo">Toteme</div>
+            <div class="brand-logo">Balenciaga</div>
+            <div class="brand-logo">Valentino</div>
+            <div class="brand-logo">Saint<br/>Laurent</div>
+            <div class="brand-logo">Celine</div>
+            <div class="brand-logo">Lemaire</div>
+            <!-- duplicates for infinite scroll -->
+            <div class="brand-logo" aria-hidden="true">Gucci</div>
+            <div class="brand-logo" aria-hidden="true">Prada</div>
+            <div class="brand-logo" aria-hidden="true">Loewe</div>
+            <div class="brand-logo" aria-hidden="true">Bottega<br/>Veneta</div>
+            <div class="brand-logo" aria-hidden="true">Jacquemus</div>
+            <div class="brand-logo" aria-hidden="true">The Row</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== EDITORIAL ===================== -->
+    <section class="editorial section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">Style stories</p>
+            <h2 class="section-title">The Edit</h2>
+          </div>
+          <a href="#" class="section-link">Read more →</a>
+        </div>
+        <div class="editorial-grid">
+          <a href="#" class="editorial-card editorial-card--large">
+            <div class="editorial-img ed-1"></div>
+            <div class="editorial-info">
+              <span class="editorial-tag">Trend Report</span>
+              <h3>The Summer Linen Edit: Everything You Need Right Now</h3>
+              <p>From breezy sets to structured blazers, linen is the fabric of the season.</p>
+            </div>
+          </a>
+          <div class="editorial-column">
+            <a href="#" class="editorial-card editorial-card--small">
+              <div class="editorial-img ed-2"></div>
+              <div class="editorial-info">
+                <span class="editorial-tag">Interview</span>
+                <h3>Inside Jacquemus's Summer Playground</h3>
+              </div>
+            </a>
+            <a href="#" class="editorial-card editorial-card--small">
+              <div class="editorial-img ed-3"></div>
+              <div class="editorial-info">
+                <span class="editorial-tag">Style Guide</span>
+                <h3>10 Ways to Wear the Oversized Blazer</h3>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== NEW IN ===================== -->
+    <section class="new-in section section--dark">
+      <div class="container">
+        <div class="section-header section-header--light">
+          <div>
+            <p class="section-eyebrow">Just dropped</p>
+            <h2 class="section-title">New In</h2>
+          </div>
+          <a href="#" class="section-link section-link--light">View all →</a>
+        </div>
+        <div class="newin-grid">
+          <a href="#" class="newin-card">
+            <div class="newin-img ni-1"></div>
+            <div class="newin-info">
+              <p class="newin-brand">Toteme</p>
+              <p class="newin-name">Signature trench coat</p>
+              <p class="newin-price">$1,490</p>
+            </div>
+          </a>
+          <a href="#" class="newin-card">
+            <div class="newin-img ni-2"></div>
+            <div class="newin-info">
+              <p class="newin-brand">Lemaire</p>
+              <p class="newin-name">Twisted top in silk</p>
+              <p class="newin-price">$380</p>
+            </div>
+          </a>
+          <a href="#" class="newin-card">
+            <div class="newin-img ni-3"></div>
+            <div class="newin-info">
+              <p class="newin-brand">Loro Piana</p>
+              <p class="newin-name">Cashmere cable-knit jumper</p>
+              <p class="newin-price">$1,850</p>
+            </div>
+          </a>
+          <a href="#" class="newin-card">
+            <div class="newin-img ni-4"></div>
+            <div class="newin-info">
+              <p class="newin-brand">Miu Miu</p>
+              <p class="newin-name">Micro-mini pleated skirt</p>
+              <p class="newin-price">$695</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FEATURES / WHY STYVIO ===================== -->
+    <section class="features section">
+      <div class="container">
+        <div class="features-grid">
+          <div class="feature-item">
+            <div class="feature-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+              </svg>
+            </div>
+            <h3>500K+ Products</h3>
+            <p>Discover pieces from hundreds of global designers and boutiques in one place.</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <h3>Secure Shopping</h3>
+            <p>Every purchase is protected. Shop with confidence across all our partner stores.</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/>
+              </svg>
+            </div>
+            <h3>Price Alerts</h3>
+            <p>Set alerts for your favourite pieces and never miss a price drop again.</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+              </svg>
+            </div>
+            <h3>Personal Wishlists</h3>
+            <p>Save and share curated lists of your favourite styles from any brand.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== NEWSLETTER ===================== -->
+    <section class="newsletter section">
+      <div class="container">
+        <div class="newsletter-inner">
+          <div class="newsletter-text">
+            <p class="section-eyebrow">Stay in the loop</p>
+            <h2>Get the weekly edit</h2>
+            <p class="newsletter-sub">New arrivals, exclusive offers, and style inspiration — delivered to your inbox.</p>
+          </div>
+          <form class="newsletter-form" id="newsletterForm">
+            <div class="newsletter-input-group">
+              <input type="email" placeholder="Enter your email address" class="newsletter-input" required />
+              <button type="submit" class="newsletter-btn">Subscribe</button>
+            </div>
+            <p class="newsletter-note">No spam. Unsubscribe anytime.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="footer-logo">STYVIO</a>
+          <p class="footer-tagline">Your personal style curator. Discover the best of fashion, all in one place.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram" class="social-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </a>
+            <a href="#" aria-label="Pinterest" class="social-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.04-2.82.18-.75 1.23-5.21 1.23-5.21s-.31-.63-.31-1.56c0-1.46.85-2.55 1.9-2.55.9 0 1.33.67 1.33 1.48 0 .9-.58 2.26-.87 3.51-.25 1.05.52 1.9 1.55 1.9 1.85 0 3.1-2.37 3.1-5.17 0-2.13-1.43-3.62-3.48-3.62-2.37 0-3.76 1.78-3.76 3.62 0 .72.28 1.49.62 1.91a.25.25 0 0 1 .06.24c-.06.26-.21.84-.23.96-.04.15-.13.18-.3.11-1.12-.52-1.82-2.17-1.82-3.49 0-2.84 2.07-5.45 5.96-5.45 3.13 0 5.56 2.23 5.56 5.21 0 3.11-1.96 5.6-4.68 5.6-.91 0-1.77-.47-2.07-1.03l-.56 2.09c-.2.78-.75 1.75-1.12 2.34.84.26 1.74.4 2.66.4 5.52 0 10-4.48 10-10S17.52 2 12 2z"/>
+              </svg>
+            </a>
+            <a href="#" aria-label="TikTok" class="social-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Shop</h4>
+            <a href="#">Women</a>
+            <a href="#">Men</a>
+            <a href="#">Bags</a>
+            <a href="#">Shoes</a>
+            <a href="#">Jewellery</a>
+            <a href="#">Sale</a>
+          </div>
+          <div class="footer-col">
+            <h4>Designers</h4>
+            <a href="#">Gucci</a>
+            <a href="#">Prada</a>
+            <a href="#">Loewe</a>
+            <a href="#">Bottega Veneta</a>
+            <a href="#">Jacquemus</a>
+            <a href="#">All designers</a>
+          </div>
+          <div class="footer-col">
+            <h4>Help</h4>
+            <a href="#">Customer Service</a>
+            <a href="#">Shipping & Returns</a>
+            <a href="#">Size Guide</a>
+            <a href="#">Track Order</a>
+            <a href="#">Contact Us</a>
+          </div>
+          <div class="footer-col">
+            <h4>Company</h4>
+            <a href="#">About STYVIO</a>
+            <a href="#">The Edit Blog</a>
+            <a href="#">Careers</a>
+            <a href="#">Press</a>
+            <a href="#">Sustainability</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 STYVIO. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Cookie Settings</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
